@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mus1-plugin-tracking-analysis"
+version = "0.1.0"
+description = "Kinematic tracking analysis plugin for MUS1"
+authors = [{ name = "MUS1 Team" }]
+requires-python = ">=3.10"
+dependencies = ["mus1>=0.0.0"]
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://github.com/llplatil/mus1-plugin-tracking-analysis"
+
+[project.entry-points."mus1.plugins"]
+Mus1TrackingAnalysis = "mus1_plugin_tracking_analysis.analysis:Mus1TrackingAnalysis"
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mus1_plugin_tracking_analysis*"]
+
+

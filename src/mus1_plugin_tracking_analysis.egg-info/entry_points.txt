@@ -1,0 +1,2 @@
+[mus1.plugins]
+Mus1TrackingAnalysis = mus1_plugin_tracking_analysis.analysis:Mus1TrackingAnalysis

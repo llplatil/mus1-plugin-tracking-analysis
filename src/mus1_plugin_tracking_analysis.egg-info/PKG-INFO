@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: mus1-plugin-tracking-analysis
+Version: 0.1.0
+Summary: Kinematic tracking analysis plugin for MUS1
+Author: MUS1 Team
+License: MIT
+Project-URL: Homepage, https://github.com/llplatil/mus1-plugin-tracking-analysis
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: mus1>=0.0.0
